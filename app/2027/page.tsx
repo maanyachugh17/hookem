@@ -17,7 +17,7 @@ export default function Hackathon2027Page() {
           <span className="font-serif font-normal italic text-primary">2027</span>
         </>
       }
-      description="Our flagship AI hackathon. A weekend of building, mentors, and prizes at The University of Texas at Austin."
+      description="A weekend AI hackathon at The University of Texas at Austin, with mentors and prizes."
     />
   )
 }

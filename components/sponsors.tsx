@@ -23,7 +23,7 @@ export function Sponsors() {
     <section id="sponsors" className="scroll-mt-8 border-t border-border px-6 py-24 md:px-10 md:py-32">
       <div className="mx-auto flex max-w-5xl flex-col gap-16">
         <h2 className="max-w-3xl text-balance text-3xl leading-tight tracking-tight md:text-5xl">
-          Made possible by our <span className="font-serif italic text-primary">sponsors</span>.
+          Our <span className="font-serif italic text-primary">sponsors</span>.
         </h2>
 
         <ul className="grid gap-10 sm:grid-cols-3 md:gap-12">

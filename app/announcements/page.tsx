@@ -59,11 +59,11 @@ export default async function AnnouncementsPage() {
       <section className="mx-auto w-full max-w-5xl flex-1 pb-20 pt-20 md:pt-28" aria-labelledby="announcements-heading">
         <div className="rise mb-12 border-b border-border pb-10 md:mb-16 md:pb-14">
           <h1 id="announcements-heading" className="text-balance text-5xl font-medium leading-none tracking-tight md:text-7xl">
-            Stay in the <span className="font-serif font-normal italic text-primary">loop.</span>
+            Event <span className="font-serif font-normal italic text-primary">announcements.</span>
           </h1>
           <div className="mt-6 flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <p className="max-w-md text-pretty text-sm leading-relaxed text-muted-foreground md:text-base">
-              Announcements, Updates and Event Check-ins.
+              Updates, events, and check-ins.
             </p>
             <Link href="/apply" className="flex w-fit items-center gap-2 text-sm transition-colors hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">
               Apply <ArrowUpRight className="size-4" aria-hidden="true" />

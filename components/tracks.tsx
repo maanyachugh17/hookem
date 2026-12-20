@@ -1,19 +1,19 @@
 const tracks = [
   {
     title: 'Agents',
-    body: 'Autonomous tools that plan, call APIs, and get real work done on your behalf.',
+    body: 'Tools that plan steps, call APIs, and complete a task with less manual work.',
   },
   {
     title: 'Vision',
-    body: 'Models that see — from accessibility tools to campus-scale computer vision.',
+    body: 'Projects that use cameras or images, such as accessibility tools or campus mapping.',
   },
   {
     title: 'Language',
-    body: 'Chat, search, and writing tools built on LLMs, grounded in data that matters.',
+    body: 'Chat, search, and writing tools built on language models and a dataset you choose.',
   },
   {
     title: 'Impact',
-    body: 'Applied ML for health, climate, and education across Austin and beyond.',
+    body: 'Machine learning projects for health, climate, or education.',
   },
 ]
 
@@ -22,7 +22,7 @@ export function Tracks() {
     <section id="tracks" className="scroll-mt-8 border-t border-border px-6 py-24 md:px-10 md:py-32">
       <div className="mx-auto flex max-w-5xl flex-col gap-16">
         <h2 className="max-w-3xl text-balance text-3xl leading-tight tracking-tight md:text-5xl">
-          Pick a <span className="font-serif italic text-primary">track</span>, or build across all of them.
+          Pick a <span className="font-serif italic text-primary">track</span>, or combine more than one.
         </h2>
 
         <ul className="grid gap-10 sm:grid-cols-2 md:gap-12">

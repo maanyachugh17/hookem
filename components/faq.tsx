@@ -1,7 +1,7 @@
 const faqs = [
   {
     question: 'Who can participate?',
-    answer: 'Any student, from any major or school. You don’t need prior AI experience — just curiosity.',
+    answer: 'Any student, from any major or school. Prior AI experience is optional.',
   },
   {
     question: 'How much does it cost?',
@@ -22,7 +22,7 @@ export function Faq() {
     <section id="faq" className="scroll-mt-8 border-t border-border px-6 py-24 md:px-10 md:py-32">
       <div className="mx-auto flex max-w-5xl flex-col gap-16">
         <h2 className="max-w-3xl text-balance text-3xl leading-tight tracking-tight md:text-5xl">
-          Questions, <span className="font-serif italic text-accent">answered</span>.
+          Common <span className="font-serif italic text-accent">questions</span>.
         </h2>
 
         <div className="flex flex-col">

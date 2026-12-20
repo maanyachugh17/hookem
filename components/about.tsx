@@ -1,15 +1,15 @@
 const pillars = [
   {
     title: 'Hack',
-    body: 'Weekend builds around agents, vision, language, and applied ML — scoped so you can actually ship.',
+    body: 'Build a weekend project in agents, vision, language, or applied machine learning.',
   },
   {
     title: 'Learn',
-    body: 'Hands-on workshops and mentors from research labs and industry. First-timers are the point, not the exception.',
+    body: 'Workshops and mentors are available during the event, including for first-time hackers.',
   },
   {
     title: 'Connect',
-    body: 'A community of Longhorns who would rather prototype an answer than debate the question.',
+    body: 'Meet other students at UT Austin and work on a team.',
   },
 ]
 
@@ -18,8 +18,8 @@ export function About() {
     <section id="about" className="border-t border-border px-6 py-24 md:px-10 md:py-32">
       <div className="mx-auto flex max-w-5xl flex-col gap-20">
         <p className="max-w-3xl text-balance text-3xl leading-tight tracking-tight md:text-5xl">
-          We host hackathons for people who are curious about{' '}
-          <span className="font-serif italic text-accent">intelligence</span> — and impatient enough to build it.
+          We run an AI{' '}
+          <span className="font-serif italic text-accent">hackathon</span> at UT Austin for students who want to build a project.
         </p>
 
         <div className="grid gap-10 md:grid-cols-3 md:gap-12">

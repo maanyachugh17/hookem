@@ -17,7 +17,7 @@ const whereToStart = [
   },
   {
     title: 'Build a small version first',
-    body: 'Get something simple working in the first few hours, then add to it. A finished small project beats an unfinished big one.',
+    body: 'Get something simple working in the first few hours, then add to it. Finish a small project before expanding it.',
   },
   {
     title: 'Ask a mentor early',

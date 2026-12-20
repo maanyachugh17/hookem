@@ -16,8 +16,8 @@ export const applicationLabels = {
   hackathons: 'How many hackathons have you been to?',
   github: 'GitHub URL',
   linkedin: 'LinkedIn URL',
-  aiAnswer: 'In 2–3 sentences, what excites you most about building in AI right now?',
-  hotTake: 'What’s your hottest take in 15 words?',
+  aiAnswer: 'In 2–3 sentences, what do you want to build with AI, and why?',
+  hotTake: 'In 15 words or fewer, what is one opinion you have about AI or hackathons?',
   conduct: 'I have read and agree to the MLH Code of Conduct.',
   sponsorSharing: 'Do you authorize Hook ’Em Hacks to share your registration information (including contact details and resume, if provided) with event sponsors for recruiting, networking, and sponsor-related opportunities?',
   mlhTerms: 'I authorize to share my application/registration information with Major League Hacking for event administration, ranking, and MLH administration in-line with the MLH Privacy Policy. I further agree to the terms of both the MLH Contest Terms and Conditions and the MLH Privacy Policy.',
@@ -101,7 +101,7 @@ export function validateResponses(r: Responses): string | null {
   if (!r.experience || !r.hackathons) return 'Choose your experience level and number of hackathons.'
   if (r.github && !profileUrl(r.github, 'github.com')) return 'Enter a GitHub profile URL beginning with https://github.com/.'
   if (r.linkedin && !profileUrl(r.linkedin, 'linkedin.com')) return 'Enter a LinkedIn profile URL beginning with https://www.linkedin.com/.'
-  if (wordCount(r.hotTake) > 15) return 'Keep your hot take to 15 words or fewer.'
+  if (wordCount(r.hotTake) > 15) return 'Keep this answer to 15 words or fewer.'
   if (!r.conduct || !r.mlhTerms || !r.liability) return 'Accept the Code of Conduct, MLH terms, and liability waiver.'
   if (!r.mlhEmails || !r.likeness || !r.accessibility) return 'Select Yes or No for MLH emails, photo permission, and accommodations.'
   return null
