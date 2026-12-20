@@ -23,7 +23,7 @@ export async function FeedbackSection() {
         Send us feedback
       </h2>
       <p className="mb-8 mt-2 text-muted-foreground">
-        Tell the organizers what worked and what didn’t. We read every response.
+        Tell the organizers what worked and what didn’t.
       </p>
       <FeedbackForm />
     </section>

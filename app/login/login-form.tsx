@@ -99,7 +99,7 @@ export function LoginForm({
         <>
           <h1 className="text-3xl font-semibold tracking-tight text-balance">Create an account</h1>
           <p className="mt-2 text-muted-foreground">
-            {next === '/apply' ? 'Create your account to start your application.' : 'Join Hook ’Em Hacks.'}
+            {next === '/apply' ? 'Create your account to start your application.' : 'Create an account for Hook ’Em Hacks.'}
           </p>
         </>
       ) : children}

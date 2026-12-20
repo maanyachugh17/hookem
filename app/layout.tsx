@@ -19,7 +19,7 @@ const instrumentSerif = Instrument_Serif({
 export const metadata: Metadata = {
   title: "Hook 'Em Hacks — AI Hackathon at UT Austin",
   description:
-    "Hook 'Em Hacks is an AI-focused hackathon organization at The University of Texas at Austin. Build what thinks next.",
+    "Hook 'Em Hacks is a student-run AI hackathon at The University of Texas at Austin.",
   generator: 'v0.app',
   icons: {
     icon: [

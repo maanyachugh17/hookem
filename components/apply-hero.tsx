@@ -42,7 +42,7 @@ export function ApplyHero() {
           Apply now
         </a>
         <p className="rise max-w-sm text-pretty text-sm leading-relaxed text-muted-foreground" style={{ animationDelay: '0.7s' }}>
-          Free to attend. No AI experience required. Just bring curiosity.
+          Free to attend. No AI experience required.
         </p>
       </div>
 

@@ -41,17 +41,15 @@ export async function Hero() {
             className="rise text-balance text-5xl font-medium leading-none tracking-tight md:text-7xl"
             style={{ animationDelay: '0.6s' }}
           >
-            Build what
+            Hook &apos;Em
             <br />
-            <span className="font-serif text-6xl font-normal italic text-primary md:text-8xl">thinks</span>{' '}
-            next.
+            <span className="font-serif text-6xl font-normal italic text-primary md:text-8xl">Hacks</span>
           </h1>
           <p
             className="rise mt-6 max-w-sm text-pretty text-sm leading-relaxed text-muted-foreground md:text-base"
             style={{ animationDelay: '0.8s' }}
           >
-            An AI-focused hackathon collective at The University of Texas at Austin. Bring an idea, leave with
-            something that learns.
+            A student-run AI hackathon at The University of Texas at Austin. Applications for 2027 are open.
           </p>
           <Link
             href="/apply"
@@ -68,10 +66,8 @@ export async function Hero() {
 
       <div className="mt-4 grid grid-cols-3 items-end text-xs text-muted-foreground">
         <span>Austin, Texas</span>
-        <span className="text-center">
-          think. build. <span className="font-serif text-sm italic text-foreground">{"hook 'em"}</span>
-        </span>
-        <span className="text-right">Est. at UT</span>
+        <span className="text-center">UT Austin</span>
+        <span className="text-right">2027</span>
       </div>
     </section>
   )
