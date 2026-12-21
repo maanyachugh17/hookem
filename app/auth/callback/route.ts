@@ -14,6 +14,7 @@ export async function GET(request: NextRequest) {
     const supabase = await createClient()
     const { error } = await supabase.auth.exchangeCodeForSession(code)
     if (!error) redirect(next)
+    console.error('Google sign-in failed:', error.message)
   }
 
   const params = new URLSearchParams({ error: 'google' })
