@@ -1,5 +1,6 @@
 import { createServerClient } from '@supabase/ssr'
 import { NextResponse, type NextRequest } from 'next/server'
+import { oauthReturnRedirect } from '@/lib/auth-callback'
 import { loginDestination } from '@/lib/auth-navigation'
 
 // Pages anyone can open without signing in.
@@ -16,6 +17,11 @@ export async function updateSession(request: NextRequest) {
   if (pathname === '/hacktoberfest' || pathname.startsWith('/hacktoberfest/')) {
     return new NextResponse('Not found', { status: 404 })
   }
+
+  // Google finishes on the Supabase Site URL, which is the homepage here.
+  // Send that return trip to the callback so the sign-in code becomes a session.
+  const oauthReturn = oauthReturnRedirect(request.nextUrl)
+  if (oauthReturn) return NextResponse.redirect(oauthReturn)
 
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL
   const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY
